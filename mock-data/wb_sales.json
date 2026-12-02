@@ -1,0 +1,47 @@
+[
+  {
+    "sale_id": "WB-SALE-001",
+    "marketplace": "WB",
+    "sku": "SKU-105",
+    "quantity": 2,
+    "unit_price": 1250.00,
+    "sale_date": "2026-11-10T11:00:00+00:00",
+    "status": "COMPLETED"
+  },
+  {
+    "sale_id": "WB-SALE-002",
+    "marketplace": "WB",
+    "sku": "SKU-106",
+    "quantity": 3,
+    "unit_price": 900.00,
+    "sale_date": "2026-11-10T15:00:00+00:00",
+    "status": "COMPLETED"
+  },
+  {
+    "sale_id": "WB-SALE-003",
+    "marketplace": "WB",
+    "sku": "SKU-108",
+    "quantity": 1,
+    "unit_price": 700.00,
+    "sale_date": "2026-11-10T17:00:00+00:00",
+    "status": "COMPLETED"
+  },
+  {
+    "sale_id": "WB-SALE-004",
+    "marketplace": "WB",
+    "sku": "SKU-105",
+    "quantity": 1,
+    "unit_price": 1250.00,
+    "sale_date": "2026-11-11T08:30:00+00:00",
+    "status": "COMPLETED"
+  },
+  {
+    "sale_id": "WB-SALE-005",
+    "marketplace": "WB",
+    "sku": "SKU-108",
+    "quantity": 2,
+    "unit_price": 700.00,
+    "sale_date": "2026-11-11T12:00:00+00:00",
+    "status": "CANCELLED"
+  }
+]

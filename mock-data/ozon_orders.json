@@ -1,0 +1,81 @@
+
+{
+  "marketplace": "OZON",
+  "orders": [
+    {
+      "order_id": "OZ-1001",
+      "fulfillment_type": "FBS",
+      "status": "NEW",
+      "created_at": "2026-11-01T08:00:00Z",
+      "updated_at": "2026-11-01T08:00:00Z",
+      "delivery_deadline": "2026-11-05T18:00:00Z",
+      "warehouse": "Minsk-01",
+      "tracking_number": null,
+      "incident": null,
+      "items": [
+        {"sku": "SKU-105", "quantity": 2, "unit_price": "1500"},
+        {"sku": "SKU-106", "quantity": 1, "unit_price": "4500"}
+      ]
+    },
+    {
+      "order_id": "OZ-1002",
+      "fulfillment_type": "FBS",
+      "status": "IN_DELIVERY",
+      "created_at": "2026-10-28T10:00:00Z",
+      "updated_at": "2026-10-30T09:00:00Z",
+      "delivery_deadline": "2026-11-02T12:00:00Z",
+      "warehouse": "Minsk-01",
+      "tracking_number": "OZ-TRACK-1002",
+      "incident": null,
+      "items": [
+        {"sku": "SKU-105", "quantity": 1, "unit_price": "1500"},
+        {"sku": "SKU-107", "quantity": 3, "unit_price": "2300"}
+      ]
+    },
+    {
+      "order_id": "OZ-1003",
+      "fulfillment_type": "FBS",
+      "status": "DELIVERED",
+      "created_at": "2026-10-25T09:00:00Z",
+      "updated_at": "2026-10-30T15:00:00Z",
+      "delivery_deadline": "2026-10-29T18:00:00Z",
+      "warehouse": "Minsk-02",
+      "tracking_number": "OZ-TRACK-1003",
+      "incident": null,
+      "items": [
+        {"sku": "SKU-105", "quantity": 4, "unit_price": "1500"},
+        {"sku": "SKU-106", "quantity": 2, "unit_price": "4500"},
+        {"sku": "SKU-107", "quantity": 1, "unit_price": "2300"}
+      ]
+    },
+    {
+      "order_id": "OZ-1004",
+      "fulfillment_type": "FBS",
+      "status": "AWAITING_PACKAGING",
+      "created_at": "2026-11-02T09:00:00Z",
+      "updated_at": "2026-11-02T10:00:00Z",
+      "delivery_deadline": null,
+      "warehouse": "Minsk-01",
+      "tracking_number": null,
+      "incident": null,
+      "items": [
+        {"sku": "SKU-107", "quantity": 2, "unit_price": "2300"}
+      ]
+    },
+    {
+      "order_id": "OZ-1005",
+      "fulfillment_type": "FBO",
+      "status": "CANCELLED",
+      "created_at": "2026-10-27T12:00:00Z",
+      "updated_at": "2026-10-28T11:00:00Z",
+      "delivery_deadline": "2026-10-30T18:00:00Z",
+      "warehouse": "Moscow-01",
+      "tracking_number": null,
+      "incident": "CUSTOMER_CANCELLED",
+      "items": [
+        {"sku": "SKU-105", "quantity": 2, "unit_price": "1500"}
+      ]
+    }
+  ]
+}
+

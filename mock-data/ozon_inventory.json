@@ -1,0 +1,30 @@
+
+[
+  {
+    "marketplace": "OZON",
+    "sku": "SKU-105",
+    "warehouse_id": "MOSCOW-01",
+    "quantity": 100,
+    "reserved_quantity": 25,
+    "safety_stock": 15,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  },
+  {
+    "marketplace": "OZON",
+    "sku": "SKU-106",
+    "warehouse_id": "MOSCOW-01",
+    "quantity": 12,
+    "reserved_quantity": 2,
+    "safety_stock": 10,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  },
+  {
+    "marketplace": "OZON",
+    "sku": "SKU-107",
+    "warehouse_id": "SAINT-PETERSBURG-01",
+    "quantity": 250,
+    "reserved_quantity": 50,
+    "safety_stock": 30,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  }
+]

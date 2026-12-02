@@ -1,0 +1,32 @@
+{
+  "orders": {
+    "WB:WB-2001": {
+      "status": "CANCELLED",
+      "updated_at": "2026-11-13T08:43:30.438253+00:00",
+      "incident": "Customer requested cancellation"
+    },
+    "OZON:OZ-1001": {
+      "status": "AWAITING_PACKAGING",
+      "updated_at": "2026-11-13T08:44:45.396019+00:00",
+      "incident": null
+    }
+  },
+  "history": [
+    {
+      "order_id": "WB-2001",
+      "marketplace": "WB",
+      "previous_status": "NEW",
+      "new_status": "CANCELLED",
+      "changed_at": "2026-11-13T08:43:30.438253+00:00",
+      "reason": "Customer requested cancellation"
+    },
+    {
+      "order_id": "OZ-1001",
+      "marketplace": "OZON",
+      "previous_status": "NEW",
+      "new_status": "AWAITING_PACKAGING",
+      "changed_at": "2026-11-13T08:44:45.396019+00:00",
+      "reason": null
+    }
+  ]
+}

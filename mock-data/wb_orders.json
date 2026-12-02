@@ -1,0 +1,80 @@
+
+{
+  "marketplace": "WB",
+  "orders": [
+    {
+      "order_id": "WB-2001",
+      "fulfillment_type": "FBS",
+      "status": "NEW",
+      "created_at": "2026-11-01T09:00:00Z",
+      "updated_at": "2026-11-01T09:00:00Z",
+      "delivery_deadline": "2026-11-06T18:00:00Z",
+      "warehouse": "Minsk-01",
+      "tracking_number": null,
+      "incident": null,
+      "items": [
+        {"sku": "SKU-105", "quantity": 3, "unit_price": "1550"},
+        {"sku": "SKU-108", "quantity": 1, "unit_price": "3200"}
+      ]
+    },
+    {
+      "order_id": "WB-2002",
+      "fulfillment_type": "FBS",
+      "status": "IN_DELIVERY",
+      "created_at": "2026-10-28T11:00:00Z",
+      "updated_at": "2026-10-30T12:00:00Z",
+      "delivery_deadline": "2026-11-02T10:00:00Z",
+      "warehouse": "Minsk-02",
+      "tracking_number": "WB-TRACK-2002",
+      "incident": null,
+      "items": [
+        {"sku": "SKU-106", "quantity": 2, "unit_price": "4500"},
+        {"sku": "SKU-108", "quantity": 2, "unit_price": "3200"}
+      ]
+    },
+    {
+      "order_id": "WB-2003",
+      "fulfillment_type": "FBS",
+      "status": "DELIVERED",
+      "created_at": "2026-10-26T10:00:00Z",
+      "updated_at": "2026-11-01T14:00:00Z",
+      "delivery_deadline": "2026-11-02T18:00:00Z",
+      "warehouse": "Minsk-01",
+      "tracking_number": "WB-TRACK-2003",
+      "incident": null,
+      "items": [
+        {"sku": "SKU-105", "quantity": 5, "unit_price": "1550"},
+        {"sku": "SKU-108", "quantity": 3, "unit_price": "3200"}
+      ]
+    },
+    {
+      "order_id": "WB-2004",
+      "fulfillment_type": "FBS",
+      "status": "AWAITING_DELIVER",
+      "created_at": "2026-11-02T08:00:00Z",
+      "updated_at": "2026-11-02T09:00:00Z",
+      "delivery_deadline": null,
+      "warehouse": "Minsk-02",
+      "tracking_number": null,
+      "incident": null,
+      "items": [
+        {"sku": "SKU-108", "quantity": 2, "unit_price": "3200"}
+      ]
+    },
+    {
+      "order_id": "WB-2005",
+      "fulfillment_type": "FBO",
+      "status": "CANCELLED",
+      "created_at": "2026-10-29T12:00:00Z",
+      "updated_at": "2026-10-30T13:00:00Z",
+      "delivery_deadline": "2026-11-01T18:00:00Z",
+      "warehouse": "Moscow-02",
+      "tracking_number": null,
+      "incident": "SELLER_CANCELLED",
+      "items": [
+        {"sku": "SKU-105", "quantity": 1, "unit_price": "1550"}
+      ]
+    }
+  ]
+}
+

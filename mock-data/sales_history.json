@@ -1,0 +1,1178 @@
+[
+    {
+        "date": "2026-10-14",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 7,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-14",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-14",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-14",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-14",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-14",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 5,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 14,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-15",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-16",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-17",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 9,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 6,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-18",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 9,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 6,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-19",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 5,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 13,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-20",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-21",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-22",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 8,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-23",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 9,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 15,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 6,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-24",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 15,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-25",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-26",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 4,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-27",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-28",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 8,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 7,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 13,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 6,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-29",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 14,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-30",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 8,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-10-31",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 8,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-01",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 8,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 2,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 4,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 10,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-02",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 7,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-03",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 5,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 13,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-04",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-05",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 5,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 11,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 5,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-06",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 8,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 13,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 14,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 6,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-07",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 10,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 8,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 14,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 6,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-08",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 6,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 7,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 6,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 12,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 3,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-09",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 5,
+        "unit_price": 3200
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "OZON",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1500
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "OZON",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "OZON",
+        "sku": "SKU-107",
+        "quantity_sold": 7,
+        "unit_price": 2300
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "WB",
+        "sku": "SKU-105",
+        "quantity_sold": 9,
+        "unit_price": 1550
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "WB",
+        "sku": "SKU-106",
+        "quantity_sold": 4,
+        "unit_price": 4500
+    },
+    {
+        "date": "2026-11-10",
+        "marketplace": "WB",
+        "sku": "SKU-108",
+        "quantity_sold": 7,
+        "unit_price": 3200
+    }
+]

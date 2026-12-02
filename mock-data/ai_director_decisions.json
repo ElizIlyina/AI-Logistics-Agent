@@ -1,0 +1,16 @@
+[
+  {
+    "recommendation_id": "RISK-OZON-OVERDUE_DELIVERY",
+    "action": "APPROVED",
+    "comment": "Одобрено руководителем",
+    "decided_at": "2026-11-19T05:46:09.401658Z",
+    "decision_mode": "HUMAN_APPROVAL"
+  },
+  {
+    "recommendation_id": "RISK-WB-OVERDUE_DELIVERY",
+    "action": "REJECTED",
+    "comment": "Отклонено руководителем: требуется дополнительная проверка",
+    "decided_at": "2026-11-19T05:48:51.521620Z",
+    "decision_mode": "HUMAN_APPROVAL"
+  }
+]

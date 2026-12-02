@@ -1,0 +1,30 @@
+
+[
+  {
+    "marketplace": "WB",
+    "sku": "SKU-105",
+    "warehouse_id": "KOLOEDINO-01",
+    "quantity": 80,
+    "reserved_quantity": 20,
+    "safety_stock": 15,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  },
+  {
+    "marketplace": "WB",
+    "sku": "SKU-106",
+    "warehouse_id": "KOLOEDINO-01",
+    "quantity": 5,
+    "reserved_quantity": 1,
+    "safety_stock": 8,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  },
+  {
+    "marketplace": "WB",
+    "sku": "SKU-108",
+    "warehouse_id": "KAZAN-01",
+    "quantity": 150,
+    "reserved_quantity": 30,
+    "safety_stock": 20,
+    "updated_at": "2026-11-11T08:00:00+00:00"
+  }
+]

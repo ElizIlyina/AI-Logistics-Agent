@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ai-logistics-agent-xez4.onrender.com/api/:path*"
+    }
+  ]
+}

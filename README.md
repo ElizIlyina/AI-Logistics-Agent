@@ -285,7 +285,7 @@ The project has been tested with Python 3.13 and Node.js/npm in the development 
 
 6.1 Clone the Repository
 
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/ElizIlyina/AI-Logistics-Agent.git
 cd AI-Logistics-Agent
 
 6.2 Backend Setup

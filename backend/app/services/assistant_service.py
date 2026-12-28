@@ -1,22 +1,25 @@
 
 import os
 
-import httpx
+from google import genai
+from google.genai import types
 
 from backend.app.services.ai_director_service import AIDirectorService
 
 
 class AssistantService:
     def __init__(self) -> None:
-        self.model = os.getenv("OLLAMA_MODEL", "qwen2.5:3b")
-        self.ollama_url = os.getenv(
-            "OLLAMA_BASE_URL",
-            "http://localhost:11434",
-        ).rstrip("/")
+        self.model = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+        self.api_key = os.getenv("GEMINI_API_KEY")
+
+        self.client = (
+            genai.Client(api_key=self.api_key)
+            if self.api_key
+            else None
+        )
 
         self.director_service = AIDirectorService()
 
-    
     def _get_logistics_context(self) -> str:
         overview = self.director_service.generate_overview()
 
@@ -69,7 +72,6 @@ class AssistantService:
             if key in metrics:
                 lines.append(f"{label}: {metrics[key]}")
 
-       
         lines.extend(["", "MARKETPLACE METRICS:"])
 
         for marketplace in data.get("marketplaces", []):
@@ -142,8 +144,10 @@ Requires approval: {recommendation.get('requires_approval')}
 
         return "\n".join(lines)
 
-
     def chat(self, message: str, language: str = "en") -> str:
+        if not self.client:
+            raise RuntimeError("GEMINI_API_KEY is not configured.")
+
         context = self._get_logistics_context()
 
         language_names = {
@@ -207,68 +211,28 @@ STRICT RULES:
 42. If fewer than three recommendations are available at a higher priority, fill the remaining positions with recommendations from the next priority level.
 43. The priority management actions section must contain exactly three unique recommendation IDs when at least three recommendations are available.
 
-
-
 Before answering, internally check that every number in your answer
 matches the supplied data.
 """
 
-        payload = {
-            "model": self.model,
-            "messages": [
-                {
-                    "role": "system",
-                    "content": system_prompt,
-                },
-                {
-                    "role": "user",
-                    "content": message,
-                },
-            ],
-            "stream": False,
-            "options": {
-                "temperature": 0.1,
-                "num_ctx": 4096,
-            },
-        }
-
         try:
-            response = httpx.post(
-                f"{self.ollama_url}/api/chat",
-                json=payload,
-                timeout=httpx.Timeout(180.0, connect=5.0),
+            response = self.client.models.generate_content(
+                model=self.model,
+                contents=message,
+                config=types.GenerateContentConfig(
+                    system_instruction=system_prompt,
+                    max_output_tokens=2048,
+                ),
             )
-            response.raise_for_status()
 
-        except httpx.ConnectError as exc:
+            answer = (response.text or "").strip()
+
+        except Exception as exc:
             raise RuntimeError(
-                "Ollama is not running. Start the Ollama application."
-            ) from exc
-
-        except httpx.TimeoutException as exc:
-            raise RuntimeError(
-                "The local AI model took too long to respond."
-            ) from exc
-
-        except httpx.HTTPStatusError as exc:
-            if exc.response.status_code == 404:
-                raise RuntimeError(
-                    f"Model '{self.model}' was not found in Ollama."
-                ) from exc
-
-            raise RuntimeError(
-                f"Ollama returned HTTP {exc.response.status_code}."
-            ) from exc
-
-        try:
-            result = response.json()
-            answer = result["message"]["content"].strip()
-        except (ValueError, KeyError, TypeError) as exc:
-            raise RuntimeError(
-                "Ollama returned an invalid response."
+                f"Gemini API request failed: {type(exc).__name__}."
             ) from exc
 
         if not answer:
-            raise RuntimeError("The AI model returned an empty response.")
+            raise RuntimeError("Gemini returned an empty response.")
 
         return answer

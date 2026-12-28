@@ -191,20 +191,21 @@ function getPriorityClass(priority: string) {
   return 'priority-low'
 }
 
+
 function App() {
   const [overview, setOverview] = useState<Overview | null>(null)
   const [activePage, setActivePage] = useState('Обзор')
   const [language, setLanguage] = useState<Language>(() => {
     const saved = localStorage.getItem('ai-logistics-language')
-    return saved === 'en' || saved === 'ar' ? saved : 'ru'
+    return saved === 'en' || saved === 'ar' || saved === 'ru' ? saved : 'en'
   })
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [lastUpdated, setLastUpdated] = useState('')
   const [decisions, setDecisions] = useState<Record<string, DirectorDecision>>({})
   const [decisionComments, setDecisionComments] = useState<Record<string, string>>({})
- const [decisionLoadingId, setDecisionLoadingId] = useState<string | null>(null)
- const [decisionError, setDecisionError] = useState('')
+  const [decisionLoadingId, setDecisionLoadingId] = useState<string | null>(null)
+  const [decisionError, setDecisionError] = useState('')
 
   const loadOverview = useCallback(async () => {
     setLoading(true)

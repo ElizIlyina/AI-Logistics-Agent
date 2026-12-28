@@ -4,35 +4,51 @@ AI-Powered Logistics Intelligence & Decision Support Platform
 
 Intelligent logistics operations. Predictive insights. Human-controlled decisions.
 
+
+
+
+
+
+## Live Application
+
+| Component | Status | Link |
+|---|---|---|
+| Production Dashboard | Deployed | [Open Dashboard](https://ai-logistics-agent-xi.vercel.app) |
+| Backend API | Deployed | [Open API](https://ai-logistics-agent-xez4.onrender.com) |
+| Swagger Documentation | Available | [API Docs](https://ai-logistics-agent-xez4.onrender.com/docs) |
+| Source Code | Public | [GitHub](https://github.com/ElizIlyina/AI-Logistics-Agent) |
+
+Deployment architecture: React frontend hosted on Vercel and FastAPI backend hosted on Render.
+
+1. Project Overview
+
 AI Logistics Director is an AI-powered logistics management and decision-support platform designed to help e-commerce businesses monitor operations, identify risks, analyze demand, manage inventory, and make better-informed logistics decisions across Ozon and Wildberries.
 
 The platform brings operational data, analytics, risk monitoring, and actionable recommendations together in a unified dashboard.
 
-It is designed around one key principle: AI should improve operational decision-making while keeping people in control of critical business decisions.
+Its central principle is simple:
 
-1. Product Overview
+AI should improve operational decision-making while keeping people in control of critical business decisions.
 
-E-commerce logistics operations involve multiple interconnected processes: order management, inventory planning, demand forecasting, warehouse operations, replenishment, and delivery performance.
+The project addresses interconnected logistics processes, including order management, inventory planning, demand forecasting, warehouse operations, replenishment, and delivery performance.
 
-When these processes are managed separately, businesses may struggle to identify operational risks early, understand the impact of changing demand, and prioritize corrective actions.
+2. The Problem
 
-AI Logistics Director addresses this challenge through a centralized intelligence layer that combines logistics monitoring, analytical services, risk detection, and AI-assisted recommendations.
+E-commerce logistics operations involve multiple interconnected processes. When these processes are managed separately, teams may face challenges such as:
 
-Key Objectives
+Limited visibility across orders, inventory, warehouses, and deliveries.
 
-Provide a unified view of logistics operations.
+Difficulty identifying operational risks early.
 
-Improve visibility into inventory, orders, warehouses, and deliveries.
+Challenges understanding changing demand and inventory pressure.
 
-Support demand forecasting and replenishment planning.
+Time-consuming manual review of operational indicators.
 
-Identify operational risks and potential delivery issues.
+Difficulty prioritizing corrective actions across different workflows.
 
-Generate prioritized recommendations.
+AI Logistics Director addresses these challenges through a centralized operational intelligence layer.
 
-Support informed decisions through a human-in-the-loop workflow.
-
-2. Core Capabilities
+3. Core Capabilities
 
 Module
 
@@ -40,67 +56,47 @@ Description
 
 AI Director
 
-Centralized operational overview, decision support, and prioritized recommendations.
+Centralized operational overview, decision support, and prioritized recommendations
 
 Demand Forecasting
 
-Analyzes historical sales data to support demand planning.
+Analysis of historical sales data to support demand planning
 
 Risk Detection
 
-Identifies operational risks requiring attention.
+Identification of operational risks requiring attention
 
 Inventory Management
 
-Provides visibility into inventory levels across marketplaces.
+Visibility into inventory levels across marketplaces
 
 Order Management
 
-Supports order monitoring and lifecycle management.
+Order monitoring and lifecycle management
 
 Replenishment
 
-Supports inventory replenishment planning.
+Inventory replenishment planning
 
 Warehouse Management
 
-Provides warehouse-related operational insights.
+Warehouse-related operational insights
 
 Delivery SLA Monitoring
 
-Helps monitor delivery performance and potential SLA risks.
+Delivery performance monitoring and potential SLA risks
 
 AI Assistant
 
-Provides an interface for interacting with the logistics assistant.
+Interface for interacting with the logistics assistant
 
 Sales Analytics
 
-Supports analysis of sales history and marketplace performance.
-
-AI Director: Decision Support
-
-The AI Director is the central operational intelligence layer.
-
-It brings together information from different logistics modules and presents:
-
-Overall operational status.
-
-Key performance and operational indicators.
-
-Detected risks.
-
-Prioritized recommendations.
-
-Decision status and available actions.
-
-Recommendations are designed to support operational teams rather than replace them.
+Analysis of sales history and marketplace performance
 
 Human-in-the-Loop Decision Model
 
 The platform uses a human-approval approach for operational recommendations.
-
-Decision flow:
 
 Operational data is collected from available application data sources.
 
@@ -114,85 +110,11 @@ A human operator reviews the proposed action.
 
 The operator makes or approves the final decision.
 
-This approach supports transparency, accountability, and controlled decision-making.
+The platform is designed to support transparency, accountability, and controlled decision-making rather than unrestricted autonomous execution.
 
-3. System Architecture
+4. System Architecture
 
 The platform follows a modular architecture with a React-based frontend and a Python backend.
-
-AI Logistics Director
-│
-├── Frontend
-│   ├── React
-│   ├── TypeScript
-│   ├── Vite
-│   └── Recharts
-│
-├── Backend
-│   ├── FastAPI Application
-│   │
-│   ├── API Layer
-│   │   ├── AI Director
-│   │   ├── Assistant
-│   │   ├── Orders
-│   │   ├── Inventory
-│   │   ├── Forecasting
-│   │   ├── Replenishment
-│   │   ├── Risk Detection
-│   │   ├── Sales Analytics
-│   │   ├── Warehouse
-│   │   └── Delivery
-│   │
-│   ├── Business Logic
-│   │   ├── AI Director Service
-│   │   ├── Forecast Service
-│   │   ├── Inventory Service
-│   │   ├── Order Services
-│   │   ├── Replenishment Service
-│   │   ├── Risk Detection Service
-│   │   ├── Warehouse Service
-│   │   └── Delivery SLA Service
-│   │
-│   └── Data Adapters
-│       ├── Ozon Adapter
-│       ├── Wildberries Adapter
-│       ├── Inventory Adapter
-│       └── Sales History Adapter
-│
-├── Mock Data
-│   ├── Orders
-│   ├── Inventory
-│   ├── Sales History
-│   └── AI Director Decisions
-│
-└── Automated Tests
-    └── Backend Test Suite
-
-Architectural Principles
-
-Modularity: Business capabilities are separated into independent services and API modules.
-
-Separation of concerns: The frontend handles presentation and user interaction, while the backend manages application logic and data processing.
-
-Scalability: The modular structure supports future integration of additional marketplaces and logistics services.
-
-Transparency: Recommendations are presented for human review.
-
-Testability: Backend services and API endpoints are covered by automated tests.
-
-4. Technology Stack
-
-Backend
-
-Python
-
-FastAPI
-
-Pydantic
-
-Uvicorn
-
-Google Gen AI SDK
 
 Frontend
 
@@ -206,19 +128,111 @@ Recharts
 
 Lucide React
 
-CSS
+Backend
 
-Development and Quality Assurance
+Python
 
-Pytest
+FastAPI
 
-HTTPX
+Pydantic
+
+Uvicorn
+
+Google Gen AI SDK
+
+Backend API Modules
+
+AI Director
+
+Assistant
+
+Orders
+
+Inventory
+
+Forecasting
+
+Replenishment
+
+Risk Detection
+
+Sales Analytics
+
+Warehouse
+
+Delivery
+
+Business Logic
+
+The backend separates business functionality into dedicated services, including:
+
+AI Director Service
+
+Forecast Service
+
+Inventory Service
+
+Order Services
+
+Replenishment Service
+
+Risk Detection Service
+
+Warehouse Service
+
+Delivery SLA Service
+
+Data Adapters
+
+The project includes adapters for marketplace and operational data sources, including Ozon, Wildberries, inventory, and sales history.
+
+The existence of adapters does not imply that live marketplace synchronization is currently enabled.
+
+Cloud Deployment
+
+Layer
+
+Technology
+
+Deployment
+
+Frontend
+
+React, TypeScript, Vite
+
+Vercel
+
+Backend
+
+Python, FastAPI, Uvicorn
+
+Render
+
+API routing
+
+Vercel rewrites
+
+Production
+
+Source control
 
 Git
 
-JSON-based demonstration datasets
+GitHub
 
-5. Repository Structure
+The frontend forwards /api/* requests to the deployed FastAPI backend through Vercel rewrites.
+
+5. Technology Stack
+
+Backend: Python, FastAPI, Pydantic, Uvicorn, Google Gen AI SDK.
+
+Frontend: React, TypeScript, Vite, Recharts, Lucide React, CSS.
+
+Quality Assurance: Pytest, HTTPX, automated backend tests.
+
+Deployment and Development: Git, GitHub, Render, Vercel, JSON-based demonstration datasets.
+
+6. Repository Structure
 
 AI-Logistics-Agent/
 │
@@ -229,7 +243,6 @@ AI-Logistics-Agent/
 │   │   ├── schemas/
 │   │   ├── services/
 │   │   └── main.py
-│   │
 │   ├── tests/
 │   └── requirements.txt
 │
@@ -239,58 +252,35 @@ AI-Logistics-Agent/
 │   │   ├── assets/
 │   │   ├── pages/
 │   │   ├── App.tsx
-│   │   ├── App.css
-│   │   ├── index.css
 │   │   └── main.tsx
-│   │
 │   ├── package.json
 │   ├── package-lock.json
-│   └── vite.config.ts
+│   ├── vite.config.ts
+│   └── vercel.json
 │
 ├── mock-data/
-│   ├── ai_director_decisions.json
-│   ├── order_lifecycle_state.json
-│   ├── ozon_inventory.json
-│   ├── ozon_orders.json
-│   ├── ozon_sales.json
-│   ├── wb_inventory.json
-│   ├── wb_orders.json
-│   ├── wb_sales.json
-│   └── sales_history.json
-│
 ├── test-cases/
-│   ├── ai_director_test_cases.md
-│   ├── demand_forecasting_test_cases.md
-│   ├── delivery_sla_test_cases.md
-│   ├── order_management_test_cases.md
-│   ├── replenishment_test_cases.md
-│   └── warehouse_test_cases.md
-│
 ├── .gitignore
 └── README.md
 
-6. Getting Started
+7. Getting Started
 
 Prerequisites
 
-Install the following tools before running the application:
-
-Python 3.11 or later
+Python 3.13
 
 Node.js and npm
 
 Git
 
-The project has been tested with Python 3.13 and Node.js/npm in the development environment.
-
-6.1 Clone the Repository
+Clone the Repository
 
 git clone https://github.com/ElizIlyina/AI-Logistics-Agent.git
 cd AI-Logistics-Agent
 
-6.2 Backend Setup
+Backend Setup
 
-Create and activate a Python virtual environment.
+Create and activate a virtual environment.
 
 Windows CMD:
 
@@ -301,11 +291,11 @@ Install dependencies:
 
 pip install -r backend\requirements.txt
 
-Start the FastAPI application from the repository root:
+Start the backend from the repository root:
 
 python -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000
 
-The backend will be available at:
+Local backend endpoints:
 
 API root: http://127.0.0.1:8000/
 
@@ -313,46 +303,30 @@ Swagger documentation: http://127.0.0.1:8000/docs
 
 Health check: http://127.0.0.1:8000/api/v1/health
 
-6.3 Frontend Setup
+Frontend Setup
 
-Open a second terminal window:
+Open a second terminal:
 
 cd dashboard
 npm ci
 npm run dev
 
-Vite will display the local frontend address in the terminal.
+Vite displays the local frontend address in the terminal.
 
-The development configuration forwards /api requests to:
+The development configuration forwards /api requests to the local backend at http://127.0.0.1:8000.
 
-http://127.0.0.1:8000
-
-Make sure the backend is running before using the dashboard.
-
-6.4 Production Build
-
-To validate and build the frontend:
+Production Build
 
 cd dashboard
 npm run build
 
-The generated production files are placed in:
+The generated production files are placed in dashboard/dist/.
 
-dashboard/dist/
-
-7. Testing and Quality Assurance
-
-Automated tests are an important part of the development process.
+8. Testing and Quality Assurance
 
 The backend test suite covers API endpoints, business services, data adapters, order lifecycle operations, inventory management, forecasting, replenishment, risk detection, and warehouse functionality.
 
-Run Backend Tests
-
-From the repository root:
-
-backend\.venv\Scripts\python.exe -m pytest backend\tests -q
-
-Current Verification Results
+Latest Verified Results
 
 Validation
 
@@ -374,15 +348,29 @@ Vite production bundling
 
 Passed
 
-Latest verified backend test result: 225 passed in 7.24 seconds.
+Render backend deployment
 
-These results reflect the development environment at the time of the latest verification.
+Live
 
-8. Demonstration Data and Integration Status
+Backend health check
 
-The current demonstration environment uses synthetic datasets representing Ozon and Wildberries logistics operations.
+Healthy
 
-The repository includes sample datasets for:
+Vercel frontend deployment
+
+Production
+
+Run backend tests from the repository root:
+
+backend\.venv\Scripts\python.exe -m pytest backend\tests -q
+
+The test result reflects the latest verified development environment and should not be interpreted as a guarantee of production performance.
+
+9. Demonstration Data and Integration Status
+
+The current public demonstration environment uses synthetic datasets representing Ozon and Wildberries logistics operations.
+
+Included demonstration datasets cover:
 
 Marketplace orders.
 
@@ -396,19 +384,15 @@ AI Director decisions.
 
 Important: The included datasets are fictional demonstration data. They do not represent actual marketplace transactions or real customer information.
 
-The presence of marketplace adapters in the codebase does not, by itself, mean that live production synchronization with Ozon or Wildberries is enabled.
+Live marketplace integration, authentication, and production data synchronization have not been verified as part of this public demo. The presence of marketplace adapters in the codebase does not mean that live production synchronization is enabled.
 
-Live marketplace integration, authentication, and production data synchronization must be configured and verified separately.
+This distinction keeps the demonstration transparent and reproducible.
 
-This distinction ensures that the demonstration environment remains transparent and reproducible.
+10. Security and Responsible Automation
 
-9. Security and Responsible Automation
+AI Logistics Director follows controlled operational decision-making principles:
 
-AI Logistics Director is designed with controlled operational decision-making in mind.
-
-Key principles include:
-
-No API credentials or secrets should be committed to the repository.
+API credentials and secrets should not be committed to the repository.
 
 Environment variables should be used for sensitive configuration.
 
@@ -418,11 +402,9 @@ Critical operational recommendations should remain subject to human review.
 
 Production integrations should use appropriate authentication and access controls.
 
-The project includes a .gitignore configuration to exclude environment files, virtual environments, generated builds, caches, and other local development artifacts.
+The project includes .gitignore rules to exclude environment files, virtual environments, generated builds, caches, and other local development artifacts.
 
-10. Current Development Status
-
-The project has an implemented backend, a React dashboard, operational modules, demonstration datasets, and an automated backend test suite.
+11. Current Development Status
 
 Implemented
 
@@ -454,13 +436,15 @@ Synthetic marketplace demonstration datasets.
 
 Automated backend tests.
 
+Public cloud deployment of frontend and backend.
+
 Further Development Opportunities
 
 Verified live Ozon and Wildberries API integrations.
 
 Production authentication and role-based access control.
 
-Persistent production data storage and deployment configuration.
+Persistent production data storage.
 
 Expanded forecasting evaluation and model monitoring.
 
@@ -472,9 +456,7 @@ Production observability, logging, and alerting.
 
 Multi-tenant support for different businesses.
 
-The development roadmap prioritizes reliable data integration, measurable business value, operational transparency, and scalable deployment.
-
-11. Business Value
+12. Business Value
 
 AI Logistics Director is intended to help logistics and e-commerce teams move from fragmented operational monitoring toward coordinated, data-informed decision-making.
 
@@ -494,26 +476,40 @@ Reduced manual effort in reviewing operational indicators.
 
 Clearer prioritization of actions for logistics teams.
 
-The platform is designed for e-commerce businesses, marketplace sellers, operations managers, supply chain teams, and logistics decision-makers.
+These are intended business outcomes, not yet independently measured results. Their impact should be validated through real operational integrations and customer pilots.
 
-12. Vision
+13. Product Vision
 
-The long-term vision is to evolve AI Logistics Director into an intelligent logistics operations platform that connects marketplace data, predictive analytics, operational workflows, and AI-assisted decision-making.
+The long-term vision is to develop AI Logistics Director into an intelligent logistics decision-support platform that connects marketplace operations, forecasting, inventory planning, warehouse processes, and delivery performance.
 
-Rather than treating forecasting, inventory, delivery, and risk management as isolated activities, the platform aims to provide a unified operational intelligence layer.
+Future development will focus on:
 
-From logistics monitoring to intelligent logistics management.
+Reliable marketplace integrations.
 
-13. Project Information
+More advanced predictive analytics.
 
-Project: AI Logistics Director
-Repository: AI-Logistics-Agent
-Category: AI / Logistics / Supply Chain / Decision Support
-Marketplaces: Ozon and Wildberries
-Application type: Web-based operational dashboard and backend API
-Development stage: Working prototype / demonstration environment
-Decision model: Human-in-the-loop
+Explainable AI recommendations.
 
-Developed as an AI-powered logistics decision-support project for the Create AI Agents Championship 2026.
+Secure enterprise workflows.
 
-AI Logistics Director — Turning logistics data into actionable decisions.
+Measurable operational performance improvements.
+
+Scalable support for multiple businesses and marketplaces.
+
+The platform is built around a consistent principle:
+
+AI provides intelligence. People retain control.
+
+Project Links
+
+Live Dashboard: https://ai-logistics-agent-xi.vercel.app
+
+Backend API: https://ai-logistics-agent-xez4.onrender.com
+
+Swagger Documentation: https://ai-logistics-agent-xez4.onrender.com/docs
+
+Health Check: https://ai-logistics-agent-xez4.onrender.com/api/v1/health
+
+GitHub Repository: https://github.com/ElizIlyina/AI-Logistics-Agent
+
+AI Logistics Director — AI-assisted logistics intelligence and human-controlled decision support for e-commerce operations.
